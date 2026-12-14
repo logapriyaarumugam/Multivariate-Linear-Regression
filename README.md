@@ -55,7 +55,8 @@ print('Predicted CO2 for the corresponding weight and volume:', predictedCO2)
 ```
 ## Output:
 
-![Uploading Screenshot 2026-11-20 221527.png…]()
+<img width="1010" height="1078" alt="Screenshot 2026-11-20 221527" src="https://github.com/user-attachments/assets/6f37cdd1-4258-40b2-a5dc-b3fb5c90457f" />
+
 
 
 ## Result
